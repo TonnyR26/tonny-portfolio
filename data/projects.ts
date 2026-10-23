@@ -14,6 +14,31 @@ type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Explore Ranomafana – Site Web Touristique",
+    description:
+      "Conception et développement d'un site web vitrine dédié à la promotion touristique de Ranomafana et Ifanadiana. Le site présente les destinations, la biodiversité, les expériences touristiques et les informations utiles aux visiteurs. Intégration d'un accès direct au téléchargement de l'application mobile Explore Ranomafana au format APK. Développement avec Spring Boot et Thymeleaf, gestion du projet avec Gradle et conteneurisation avec Docker pour faciliter la construction et le déploiement sur Render. Le site propose une interface responsive et une expérience utilisateur orientée vers la découverte de la région.",
+    stack: [
+      "Java",
+      "Spring Boot",
+      "Thymeleaf",
+      "Gradle",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Docker",
+      "Render",
+      "Responsive Design",
+    ],
+    icon: "🌍",
+    links: [
+      {
+        type: "web" as const,
+        url: "https://ranomafana-guide-app.onrender.com/#application",
+        label: "Visiter le site",
+      },
+    ],
+  },
+  {
     title: "Explore Ranomafana Ifanadiana",
     description:
       "Développement d'une application mobile dédiée à la découverte touristique de Ranomafana et Ifanadiana. L'application permet de consulter les hébergements, restaurants, piscines, sites touristiques et lieux à découvrir, avec intégration de cartes interactives et de Google Maps. Elle propose également la consultation de la météo en temps réel, des actualités et événements locaux ainsi qu'une présentation de la région. L'application est conçue avec une approche moderne et orientée expérience utilisateur, avec une architecture permettant notamment la gestion de données locales et le fonctionnement hors ligne de certaines fonctionnalités.",
