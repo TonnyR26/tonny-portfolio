@@ -57,7 +57,7 @@ export const projects: Project[] = [
     links: [
       {
         type: "mobile" as const,
-        url: "https://lemurcoffeehotel.com/downloads/Explore%20ranomafana.apk",
+        url: "https://lemurcoffeehotel.com/downloads/Explore%20Ranomafana.apk",
         label: "Voir l'application",
       },
     ],
